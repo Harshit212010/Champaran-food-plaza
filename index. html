@@ -1,0 +1,176 @@
+export default function ChamparanFoodPlaza() { return ( <div className="min-h-screen bg-black text-white font-sans"> {/* Hero Section */} <section className="h-screen bg-cover bg-center flex items-center justify-center text-center px-6" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1600&auto=format&fit=crop')", }} > <div className="bg-black/60 p-8 rounded-3xl max-w-3xl shadow-2xl"> <h1 className="text-5xl md:text-7xl font-bold text-yellow-400 mb-4"> Champaran Food Plaza </h1> <p className="text-xl md:text-2xl text-gray-200 mb-6"> Luxury Veg & Non‑Veg Restaurant in Patna </p> <p className="text-gray-300 mb-8 text-lg"> Taste the authentic flavors of Bihar with our rich curries, delicious handi specials, and premium dining experience. </p> <a
+href="#booking"
+className="bg-yellow-400 text-black px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-yellow-300 transition"
+> Book Your Table </a> </div> </section>
+
+{/* About Section */}
+  <section className="py-20 px-6 md:px-20 bg-zinc-950">
+    <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <img
+        src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop"
+        alt="Restaurant"
+        className="rounded-3xl shadow-2xl h-[420px] w-full object-cover"
+      />
+
+      <div>
+        <h2 className="text-4xl font-bold text-yellow-400 mb-6">
+          About Us
+        </h2>
+        <p className="text-gray-300 text-lg leading-8">
+          Champaran Food Plaza is a luxury dining destination located in
+          Hanuman Nagar, Kankarbagh, Patna near Ishwar Dayaal Memorial
+          Hospital. We serve both veg and non‑veg dishes prepared with rich
+          spices, premium ingredients, and authentic taste.
+        </p>
+        <p className="text-gray-400 mt-5 text-lg leading-8">
+          Whether you want a family dinner, party, or casual lunch, we offer
+          a comfortable and elegant experience for every guest.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  {/* Special Dishes */}
+  <section className="py-20 px-6 md:px-20 bg-black">
+    <div className="max-w-7xl mx-auto">
+      <h2 className="text-4xl font-bold text-center text-yellow-400 mb-14">
+        Our Special Dishes
+      </h2>
+
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {[
+          {
+            name: 'Chicken Curry',
+            image:
+              'https://images.unsplash.com/photo-1604908176997-431ec0f1b4a2?q=80&w=1200&auto=format&fit=crop',
+          },
+          {
+            name: 'Mutton Handi',
+            image:
+              'https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop',
+          },
+          {
+            name: 'Fish Fry',
+            image:
+              'https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?q=80&w=1200&auto=format&fit=crop',
+          },
+          {
+            name: 'Paneer Kadhai',
+            image:
+              'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=1200&auto=format&fit=crop',
+          },
+          {
+            name: 'Baby Corn Soup',
+            image:
+              'https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=1200&auto=format&fit=crop',
+          },
+          {
+            name: 'Chilly Mushroom',
+            image:
+              'https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=80&w=1200&auto=format&fit=crop',
+          },
+        ].map((dish, index) => (
+          <div
+            key={index}
+            className="bg-zinc-900 rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition duration-300"
+          >
+            <img
+              src={dish.image}
+              alt={dish.name}
+              className="h-64 w-full object-cover"
+            />
+            <div className="p-6">
+              <h3 className="text-2xl font-semibold text-yellow-300">
+                {dish.name}
+              </h3>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* Booking Section */}
+  <section
+    id="booking"
+    className="py-20 px-6 md:px-20 bg-zinc-950"
+  >
+    <div className="max-w-4xl mx-auto bg-black rounded-3xl p-10 shadow-2xl border border-yellow-500/20">
+      <h2 className="text-4xl font-bold text-yellow-400 text-center mb-10">
+        Reserve Your Table
+      </h2>
+
+      <form className="grid md:grid-cols-2 gap-6">
+        <input
+          type="text"
+          placeholder="Full Name"
+          className="bg-zinc-900 p-4 rounded-2xl outline-none border border-zinc-700"
+        />
+
+        <input
+          type="tel"
+          placeholder="Phone Number"
+          className="bg-zinc-900 p-4 rounded-2xl outline-none border border-zinc-700"
+        />
+
+        <input
+          type="date"
+          className="bg-zinc-900 p-4 rounded-2xl outline-none border border-zinc-700"
+        />
+
+        <input
+          type="time"
+          className="bg-zinc-900 p-4 rounded-2xl outline-none border border-zinc-700"
+        />
+
+        <input
+          type="number"
+          placeholder="Number of Guests"
+          className="bg-zinc-900 p-4 rounded-2xl outline-none border border-zinc-700 md:col-span-2"
+        />
+
+        <button
+          type="submit"
+          className="bg-yellow-400 text-black py-4 rounded-2xl font-bold text-lg hover:bg-yellow-300 transition md:col-span-2"
+        >
+          Book Table
+        </button>
+      </form>
+    </div>
+  </section>
+
+  {/* Contact Section */}
+  <section className="py-20 px-6 md:px-20 bg-black text-center">
+    <h2 className="text-4xl font-bold text-yellow-400 mb-8">
+      Contact Us
+    </h2>
+
+    <div className="space-y-4 text-lg text-gray-300">
+      <p>
+        Hanuman Nagar, Kankarbagh, Patna
+        <br />
+        Near Ishwar Dayaal Memorial Hospital
+      </p>
+
+      <p>
+        Phone / WhatsApp: <span className="text-yellow-300">9110055220</span>
+      </p>
+    </div>
+
+    <a
+      href="https://wa.me/919110055220"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-block mt-8 bg-green-500 px-8 py-4 rounded-2xl text-lg font-semibold hover:scale-105 transition"
+    >
+      Chat on WhatsApp
+    </a>
+  </section>
+
+  {/* Footer */}
+  <footer className="bg-zinc-950 py-6 text-center text-gray-500 border-t border-zinc-800">
+    © 2026 Champaran Food Plaza • All Rights Reserved
+  </footer>
+</div>
+
+); }
